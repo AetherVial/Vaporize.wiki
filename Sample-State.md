@@ -1,6 +1,6 @@
     {
     entities: {
-        songs: {
+        tracks: {
             '1': {
                 id: 1,
                 title: "Non Non Biyori",
@@ -13,7 +13,7 @@
             '1': {
                 id: 1,
                 name: "NANORipe",
-                songIds: [1],
+                trackIds: [1],
                 albumIds: [1],
                 genre: ["pop", "country", "japanese"]
             }
@@ -44,7 +44,7 @@
                 id: 1,
                 userId: 1,
                 name: "Lofi / Chill Hip Hop Beats to Study By",
-                songIds: [1,2,3,4,5]
+                trackIds: [1,2,3,4,5]
             }
         }
     },
