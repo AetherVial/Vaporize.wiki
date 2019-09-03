@@ -75,6 +75,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 ***
 ### Playlist Follows
+column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 playlist_id | integer | not null, indexed
