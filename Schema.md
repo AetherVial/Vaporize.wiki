@@ -1,6 +1,4 @@
-***
-User
-***
+### User
 column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -13,8 +11,7 @@ session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-Tracks
-***
+### Tracks
 column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -24,8 +21,7 @@ album_id | integer | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-Artists
-***
+### Artists
 column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -33,8 +29,7 @@ name | string | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-Albums
-***
+### Albums
 column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -43,8 +38,7 @@ artist_id | integer | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-Playlists
-***
+### Playlists
 column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -53,8 +47,7 @@ user_id | integer | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-Playlist Tracks
-***
+### Playlist Tracks
 column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -63,12 +56,28 @@ playlist_id | integer | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-User Follows
-***
+### User Follows
 column name | data type | validations
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 follower_id | integer | not null, indexed
 followed_user_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
+***
+### Artist Follows
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+artist_id | integer | not null, indexed
+user_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
+***
+### Playlist Follows
+------------ | ------------- | -------------
+id | integer | not null, primary key
+playlist_id | integer | not null, indexed
+user_id | integer | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
