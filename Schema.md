@@ -1,4 +1,3 @@
-
 ***
 User
 ***
@@ -54,3 +53,22 @@ user_id | integer | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
+Playlist Tracks
+***
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+track_id | integer | not null, indexed
+playlist_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
+***
+User Follows
+***
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+follower_id | integer | not null, indexed
+followed_user_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
