@@ -14,7 +14,8 @@
                 id: 1,
                 name: "NANORipe",
                 songIds: [1],
-                albumIds: [1]
+                albumIds: [1],
+                genre: ["pop", "country", "japanese"]
             }
         },
         albums: {
