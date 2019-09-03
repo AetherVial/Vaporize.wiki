@@ -1,0 +1,56 @@
+
+***
+User
+***
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+username | string | not null, indexed
+first_name | string | not null, indexed
+last_name | string | not null, indexed
+email | string | not null, indexed
+password_digest | string | not null
+session_token | string | not null, indexed, unique
+created_at | datetime | not null
+updated_at | datetime | not null
+***
+Tracks
+***
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+title | string | not null, indexed
+artist_id | integer | not null, indexed
+album_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
+***
+Artists
+***
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+name | string | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
+***
+Albums
+***
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+title | string | not null, indexed
+artist_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
+***
+Playlists
+***
+column name | data type | validations
+------------ | ------------- | -------------
+id | integer | not null, primary key
+title | string | not null, indexed
+user_id | integer | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
+***
