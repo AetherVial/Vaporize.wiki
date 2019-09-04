@@ -1,9 +1,16 @@
-Welcome to the Vaporize wiki!
+## Welcome to the Vaporize wiki!
 
-Technologies Used:  
-Javascript  
-Ruby on Rails  
-Postgresql  
-CSS / HTML  
-AWS S3  
+This is my production summary of Vaporize, a modified Spotify clone. In this wiki, you can find my production notes, schema, sample state, tech stack and some production screenshots. This page is still under construction!
+
+### Technologies Used:  
+* Javascript  
+* Ruby on Rails  
+* Postgresql  
+* CSS / HTML  
+* AWS S3  
+
+### Wiki Navigation
+* [MVP List](https://github.com/AetherVial/Vaporize/wiki/MVP-List)
+* [Sample State](https://github.com/AetherVial/Vaporize/wiki/Sample-State)
+* [Schema](https://github.com/AetherVial/Vaporize/wiki/Schema)
 
