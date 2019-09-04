@@ -13,4 +13,6 @@ This is my production summary of Vaporize, a modified Spotify clone. In this wik
 * [MVP List](https://github.com/AetherVial/Vaporize/wiki/MVP-List)
 * [Sample State](https://github.com/AetherVial/Vaporize/wiki/Sample-State)
 * [Schema](https://github.com/AetherVial/Vaporize/wiki/Schema)
+* [Frontend Routes](https://github.com/AetherVial/Vaporize/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/AetherVial/Vaporize/wiki/Backend-Routes)
 
