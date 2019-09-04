@@ -1,4 +1,4 @@
-### User
+### ```user```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -11,7 +11,7 @@ session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Tracks
+### ```tracks```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -21,7 +21,7 @@ album_id | integer | not null, indexed, foreign key on Albums
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Artists
+### ```artists```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -29,7 +29,7 @@ name | string | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Albums
+### ```albums```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -38,7 +38,7 @@ artist_id | integer | not null, indexed, foreign key on Artists
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Playlists
+### ```playlists```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -47,7 +47,7 @@ user_id | integer | not null, indexed, foreign key on Users
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Playlist Tracks
+### ```playlist tracks```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -56,7 +56,7 @@ user_id | integer | not null, indexed, foreign key on Users
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### User Follows
+### ```user follows```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -65,7 +65,7 @@ followed_user_id | integer | not null, indexed, self join on Users
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Artist Follows
+### ```artist follows```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -74,7 +74,7 @@ user_id | integer | not null, indexed, foreign key on Users
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Playlist Follows
+### ```playlist follows```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
@@ -83,7 +83,7 @@ user_id | integer | not null, indexed, foreign key on Users
 created_at | datetime | not null
 updated_at | datetime | not null
 ***
-### Favorited Tracks
+### ```favorited tracks```
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
