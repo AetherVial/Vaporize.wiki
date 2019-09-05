@@ -4,6 +4,8 @@ Spotify is a free / paid web application that plays music. Its key features are 
 ## MVPs
 
 1. User Authentication
+ * A user should be able to sign up, log in, and logout.
+ * A login session persists through a page refresh.
 2. Pushing to Heroku
 3. Production README
 4. Playlist CRUD 
