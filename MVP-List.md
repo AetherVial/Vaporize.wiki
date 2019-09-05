@@ -17,5 +17,7 @@ Spotify is a free / paid web application that plays music. Its key features are 
  * User should be shown their own followed playlists, users, and artists.
  * An update to the database from an artist should be reflected on the user's homepage
  * An update to a playlist or a new playlist from a followed user should be reflected on the user's homepage
-8. Bonus: Radio (shuffle play)  
-9. Bonus: Explore Page  
+8. Bonus: Radio (shuffle play)
+ * randomly plays a song on the current playlist  
+9. Bonus: Explore Page
+ * Populates a page of unfollowed artists / playlists based on genres a user listens to  
