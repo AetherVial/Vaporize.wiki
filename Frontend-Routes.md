@@ -29,7 +29,7 @@ The following routes will happen AFTER `App` renders
 * `/albums/:albumId`
   * AlbumComponent
     * SongIndex
-    * SongIndexItem
+      * SongIndexItem
 * `/playlists/new`
   * PlaylistForm
 * `/playlists/edit`
