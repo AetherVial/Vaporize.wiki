@@ -49,7 +49,7 @@
         }
     },
     ui: {
-        loading: true/false
+        current_song_id: 1
     },
     errors: {
         login: ["Incorrect username/password combination"]
