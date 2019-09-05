@@ -13,7 +13,7 @@ The following routes will happen AFTER `App` renders
 * `/signup`
   * SessionForm
 * `/browse`
-  * Renders main App page (home page)
+  * Renders main App page (home page) after login
     * `PlaylistIndexItem`
     * `ArtistIndexItem`
 * `/users/:userId`
