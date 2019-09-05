@@ -33,7 +33,7 @@
 ```POST /api/playlist``` -creates a new playlist  
 ***
 ## ```favorited_tracks``` 
-```POST /api/chirps/:chirp_id/likes``` - 'favorites' a song  
-```DELETE /api/chirps/:chirp_id/likes``` -'un-favorites' a song
+```POST /api/tracks/:track_id/favorites``` - 'favorites' a song  
+```DELETE /api/tracks/:track_id/favorites``` -'un-favorites' a song
 
 
