@@ -17,23 +17,24 @@ The following routes will happen AFTER `App` renders
     * `PlaylistIndexItem`
     * `ArtistIndexItem`
 * `/users/:userId`
-  * ProfileComponent
+  * UserProfileComponent
     * PlaylistIndex
       * PlaylistIndexItem
 * `/artists/:artistId`
-  * ArtistComponent
+  * ArtistProfileComponent
     * AlbumIndex
       * AlbumIndexItem
     * SongIndex
       * SongIndexItem
 * `/albums/:albumId`
-  * AlbumComponent
+  * AlbumProfileComponent
     * SongIndex
       * SongIndexItem
+* `/playlists/:playlistId`
+  * PlaylistProfile
+    * TrackIndex
+      * TrackIndexItems
 * `/playlists/new`
   * PlaylistForm
 * `/playlists/edit`
   * PlaylistForm
-* `/playlists/:playlistId`
-  * TrackIndex
-    * TrackIndexItems
