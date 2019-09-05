@@ -106,8 +106,8 @@ column name | data type | details
 column name | data type | details
 ------------ | ------------- | -------------
 ```id``` | integer | not null, primary key
-```user_id``` | integer | not null, indexed, foreign key on Users
-```track_id``` | integer | not null, indexed, foreign key on Tracks
+```user_id``` | integer | not null, indexed
+```track_id``` | integer | not null, indexed
 ***
 * ```user_id``` references ```users```
 * ```track_id``` references ```tracks```
