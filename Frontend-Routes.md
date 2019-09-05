@@ -14,8 +14,10 @@ The following routes will happen AFTER `App` renders
   * SessionForm
 * `/browse`
   * Renders main App page (home page) after login
-    * `PlaylistIndexItem`
-    * `ArtistIndexItem`
+    * PlaylistIndex
+      * PlaylistIndexItem
+    * ArtistIndex
+      * ArtistIndexItem
 * `/users/:userId`
   * UserProfileComponent
     * PlaylistIndex
