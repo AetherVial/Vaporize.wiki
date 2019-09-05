@@ -1,26 +1,39 @@
 ### Frontend Routes
 Our components are organized as follows:
 
-*```Root```
-  * App  
-The following routes will happen AFTER ```App``` renders
-* ```/```
-  * Splash
-* ```/login```
+*`Root`
+  * ```App``` 
+The following routes will happen AFTER `App` renders
+* `/`
+  * Splash - protected from logged in users
+  * Nav - stays on the page after login
+  * Footer - stays on the page after login
+* `/login`
   * SessionForm
-* ```/signup```
+* `/signup`
   * SessionForm
-* ```/browse```
+* `/browse`
   * Renders main App page (home page)
-    * ```PlaylistIndexItem```
-    * ```ArtistIndexItem```
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+    * `PlaylistIndexItem`
+    * `ArtistIndexItem`
+* `/users/:userId`
+  * ProfileComponent
+    * PlaylistIndex
+      * PlaylistIndexItem
+* `/artists/:artistId`
+  * ArtistComponent
+    * AlbumIndex
+      * AlbumIndexItem
+    * SongIndex
+      * SongIndexItem
+* `/albums/:albumId`
+  * AlbumComponent
+    * SongIndex
+    * SongIndexItem
+* `/playlists/new`
+  * PlaylistForm
+* `/playlists/edit`
+  * PlaylistForm
+* `/playlists/:playlistId`
+  * TrackIndex
+    * TrackIndexItems
