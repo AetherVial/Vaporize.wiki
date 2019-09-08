@@ -49,7 +49,8 @@
         }
     },
     ui: {
-        current_song_id: 1
+        playing?: True,
+        queue: [1,2,3,4,5]
     },
     errors: {
         login: ["Incorrect username/password combination"]
