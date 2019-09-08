@@ -64,8 +64,7 @@ column name | data type | details
 ```updated_at``` | datetime | not null
 ***
 * ```track_id``` references ```tracks```
-* ```user_id``` references ```users```
-***
+* ```playlist_id``` references ```playlists```
 ### ```user follows```
 column name | data type | details
 ------------ | ------------- | -------------
