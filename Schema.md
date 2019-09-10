@@ -59,7 +59,7 @@ column name | data type | details
 ------------ | ------------- | -------------
 ```id``` | integer | not null, primary key
 ```track_id``` | integer | not null, indexed
-```user_id``` | integer | not null, indexed
+```playlist_id``` | integer | not null, indexed
 ```created_at``` | datetime | not null
 ```updated_at``` | datetime | not null
 ***
