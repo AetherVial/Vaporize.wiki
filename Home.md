@@ -2,7 +2,7 @@
 
 This is my production summary of Vaporize, a modified Spotify clone. In this wiki, you can find my production notes, schema, sample state, tech stack and some production screenshots. This page is still under construction!
 
-vaporize-sh.herokuapp.com
+[Link to Live](vaporize-sh.herokuapp.com)
 
 ### Technologies Used:  
 * Javascript  
